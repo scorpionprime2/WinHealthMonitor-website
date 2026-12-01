@@ -31,15 +31,16 @@
     .button:hover { background: #2F80D1; }
     .meta { color: #52627A; font-size: .92rem; }
     .purchase { margin: 0 0 32px; }
-    .purchase-card { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: center; gap: 22px; padding: 22px; border: 1px solid #E1E7F0; border-radius: 12px; background: #F7F9FC; }
+    .purchase-card { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: center; gap: 22px; padding: 26px; border: 2px solid #F59E0B; border-radius: 12px; background: #FFF7E6; }
     .purchase-card h2 { color: #24344D; }
-    .purchase-kicker { color: #2463A6; font-size: .78rem; font-weight: 750; letter-spacing: .1em; }
+    .purchase-kicker { color: #B45309; font-size: .82rem; font-weight: 800; letter-spacing: .1em; }
     .purchase h2 { margin: 6px 0; }
     .purchase-price { margin: 8px 0; color: #405674; }
     .purchase-price strong { color: #172B4D; font-size: 2rem; }
     .purchase-license { margin: 0; color: #52627A; }
-    .purchase-link { display: block; padding: 12px 18px; border-radius: 7px; background: #2463A6; color: #F8FAFC; font-weight: 750; text-align: center; text-decoration: none; }
-    .purchase-link:hover { background: #2F80D1; }
+    .purchase-link { display: block; min-width: 240px; padding: 16px 24px; border: 2px solid #B45309; border-radius: 9px; background: #D97706; color: #FFFFFF; font-size: 1.08rem; font-weight: 800; text-align: center; text-decoration: none; box-shadow: 0 3px 8px rgb(124 45 18 / 22%); }
+    .purchase-link:hover { background: #B45309; }
+    .purchase-link:focus-visible { outline-color: #92400E; }
     .purchase-note { margin: 12px 0 0; color: #405674; font-size: .86rem; }
     .ad { margin: 16px 0 54px; padding: 22px; border: 1px dashed #DCE5F0; border-left: 4px solid #D97757; border-radius: 10px; background: #E7F0FF; color: #405674; }
     .ad-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: start; gap: 22px; }
@@ -105,9 +106,9 @@
     <section class="purchase" aria-labelledby="donation-title">
       <div class="purchase-card">
         <div>
-          <span class="purchase-kicker">SUPPORT DEVELOPMENT</span>
-          <h2 id="donation-title">Enjoying WinHealthMonitor?</h2>
-          <p class="purchase-license">Donations are optional and do not unlock features.</p>
+          <span class="purchase-kicker">OPTIONAL DONATION</span>
+          <h2 id="donation-title">Support WinHealthMonitor</h2>
+          <p class="purchase-license">Help support ongoing development. Donations do not unlock features.</p>
         </div>
         <div>
           <a class="purchase-link" href="https://www.paypal.com/ncp/payment/XLQ3KGDWZVXXA" target="_blank" rel="noopener noreferrer">Donate with PayPal</a>
